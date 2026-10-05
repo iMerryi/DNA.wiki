@@ -18,7 +18,7 @@
 3. 存储原始文件、DNA 编码结果、解码记录；
 4. 对外提供读写数据库的接口，供 ui 界面和 AI 模块调用。
 
-模块 3：**Ollama AI 交互模块**
+模块 3：**Ollama AI 交互模块**  
 **文件名：`ollama_api.py`**  
 全称：ollama application programming interface  
 职责：
